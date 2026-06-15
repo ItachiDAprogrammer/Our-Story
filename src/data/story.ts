@@ -82,7 +82,7 @@ export const beginningEntries: BeginningEntry[] = [
     title: "The Badoo Profile",
     description:
       "Our story started in a way neither of us could have predicted. I came across your profile on Badoo and immediately noticed how interesting you were. You even had your number in your bio. Instead of matching with you, I took the number and swiped left because, in my mind, I already had what I needed and didn't want to waste a swipe. We still laugh about that today. Looking back, it's funny to think that one left swipe somehow led to one of the most important relationships of my life.",
-       image: "/photos/beginning-1.png",
+       image: "/photos/beginning-1.jpg",
   },
   
   {
